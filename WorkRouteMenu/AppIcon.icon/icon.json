@@ -1,13 +1,21 @@
 {
   "fill": {
-    "automatic-gradient": "srgb:0.36,0.34,0.86,1"
+    "automatic-gradient": "srgb:0.95,0.965,1,1"
   },
   "groups": [
     {
       "layers": [
         {
           "image-name": "mark.svg",
-          "name": "双环连接"
+          "name": "主线路"
+        }
+      ]
+    },
+    {
+      "layers": [
+        {
+          "image-name": "route.svg",
+          "name": "副线路"
         }
       ]
     }
