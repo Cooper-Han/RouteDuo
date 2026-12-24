@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
-  <g fill="#175BFF">
-    <path d="M218 563 C183 373 320 210 508 210 C589 210 660 241 711 287 C729 303 721 330 699 336 C609 360 560 402 501 461 C428 534 353 578 250 587 Q223 589 218 563Z"/>
-    <circle cx="379" cy="418" r="61" fill="#FFFFFF"/>
+  <defs><linearGradient id="a" x1="0%" y1="0%" x2="35%" y2="100%"><stop offset="0%" stop-color="#73caff"/><stop offset="50%" stop-color="#3393ff"/><stop offset="100%" stop-color="#2257e3"/></linearGradient></defs>
+  <g transform="rotate(-10 512 512)">
+  <rect x="196" y="303" width="337" height="424" rx="161" fill="url(#a)"/>
+  <rect x="288" y="458" width="44" height="90" rx="22" fill="#11213b"/>
+  <rect x="397" y="458" width="44" height="90" rx="22" fill="#11213b"/>
   </g>
 </svg>

@@ -1,13 +1,13 @@
 {
   "fill": {
-    "automatic-gradient": "srgb:0.95,0.965,1,1"
+    "automatic-gradient": "srgb:1,0.815,0.37,1"
   },
   "groups": [
     {
       "layers": [
         {
           "image-name": "mark.svg",
-          "name": "主线路"
+          "name": "蓝色搭档"
         }
       ]
     },
@@ -15,7 +15,7 @@
       "layers": [
         {
           "image-name": "route.svg",
-          "name": "副线路"
+          "name": "白色搭档与无线信号"
         }
       ]
     }
